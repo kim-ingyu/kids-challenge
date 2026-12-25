@@ -5,11 +5,11 @@
 var START = '2026-12-25', END = '2027-01-31';
 
 var KIDS = [
-  { id: 'jg', name: '재겸', emoji: '🐯', tab: 'PLAYER 1',
+  { id: 'jg', name: '재겸', emoji: '🐑', tab: 'PLAYER 1',
     color: '#2F6BE6', deep: '#1F4FC2', soft: '#E7EEFF',
     habits: ['쎈', '기응', '매.비', '주산', '영어', '피아노', '운동', '독서', '영어\n영상', '일기', '글쓰기'],
     icons:  ['📕', '✏️', '📰', '🔢', '🔤', '🎹', '⚽', '📖', '🎬', '📔', '✍️'] },
-  { id: 'ih', name: '이훤', emoji: '🐼', tab: 'PLAYER 2',
+  { id: 'ih', name: '이훤', emoji: '🐶', tab: 'PLAYER 2',
     color: '#F2711C', deep: '#C95406', soft: '#FFF0E3',
     habits: ['피아노\n15분', '주산\n30분', '수학\n30분', '독서록', '일기\n쓰기', '글책 읽기\n30분', '영어영상\n30분', '영어\n20분', '뿌독\n1회'],
     icons:  ['🎹', '🔢', '➗', '📝', '📔', '📖', '🎬', '🔤', '🌱'] }
